@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder</title>
+<link rel="stylesheet" href="style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+
+<body>
+
+<main class="container">
+
+  <header class="header">
+    <h1>
+      <i class="fas fa-utensils" aria-hidden="true"></i>
+      Recipe Finder
+    </h1>
+    <p>Find delicious recipes from around the world</p>
+  </header>
+
+  <p class="api-link">
+    Data from
+    <a href="https://www.themealdb.com/api.php" target="_blank" rel="noopener">
+      TheMealDB 🧑‍🍳
+    </a>
+  </p>
+
+  <section class="search-container" aria-label="Recipe search">
+    <input
+      type="text"
+      id="search-input"
+      placeholder="Search for meals or keywords"
+      autocomplete="off"
+    />
+    <button id="search-btn">Search</button>
+  </section>
+
+  <section id="error-container" class="hidden" role="alert">
+    <p>No meals found. Try another search term!</p>
+  </section>
+
+  <section id="result-heading"></section>
+
+  <section id="meals" class="meals-container"></section>
+
+  <section id="meal-details" class="hidden">
+    <button id="back-btn" aria-label="Go back">
+      <i class="fas fa-arrow-left" aria-hidden="true"></i>
+      Back to recipes
+    </button>
+
+    <div class="meal-details-content"></div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
